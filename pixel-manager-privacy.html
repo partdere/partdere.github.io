@@ -30,7 +30,7 @@
 
 <section id="tr" lang="tr">
 <h1>Pixel League Gizlilik Politikası</h1>
-<p class="muted">Yürürlük tarihi: 29.12.2026</p>
+<p class="muted">Yürürlük tarihi: 30.12.2026</p>
 
 <p>Bu metin, Pixel League mobil oyununun hangi verileri kullandığını ve haklarını açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki aydınlatma metni yerine de geçer. Oyunun tarayıcıda açılan deneme sürümü için de geçerlidir; o sürümde "telefonunda" denilen kayıtlar tarayıcında tutulur, sayfayı açtığında bağlantını Cloudflare iletir.</p>
 
@@ -42,6 +42,7 @@
   <li>Kariyer ve bilgisayara karşı hızlı maç için hesap açman gerekmez. Bu kayıtların telefonunda kalır, bize gönderilmez.</li>
   <li>Online maç isteğe bağlıdır. Oynamak istersen bir kullanıcı adı seçersin; bu ad ve maç sonuçların sunucumuzda saklanır.</li>
   <li>Gerçek adını, e-postanı, telefonunu, rehberini, fotoğraflarını veya kesin konumunu istemeyiz.</li>
+  <li>Davet bildirimi kapalı gelir; istersen Online ekranından açar, istediğin zaman kapatırsın.</li>
   <li>Online hesabını istediğin zaman <a href="#hesap-silme">silebilirsin</a>.</li>
   <li>Oyunda reklam yoktur.</li>
   <li>Verilerini satmayız.</li>
@@ -52,7 +53,7 @@
 
 
 <h2>4. Online maçta işlenen veriler</h2>
-<p>Bu bölüm yalnızca "Online oyna" ekranını açarsan geçerlidir.</p>
+<p>Bu bölüm yalnızca "Online maç" ekranını açarsan geçerlidir.</p>
 <table>
   <tr><th>Veri</th><th>Amaç</th><th>Süre</th></tr>
   <tr><td>Seçtiğin kullanıcı adı ve hesabın açıldığı tarih</td><td>Rakibinle eşleşmen</td><td>Hesabını silene kadar</td></tr>
@@ -60,6 +61,8 @@
   <tr><td>Hesap anahtarının geri çevrilemeyen özeti</td><td>Adını yalnızca senin telefonunun kullanabilmesi</td><td>Hesabını silene kadar</td></tr>
   <tr><td>Engellediğin kullanıcı adları</td><td>O kişilerden davet almaman</td><td>Sen veya engellediğin kişi hesabını silene kadar</td></tr>
   <tr><td>Maç içindeki hareketlerin ve bağlantı gecikmen (ping)</td><td>Maçı yürütmek ve bağlantı durumunu göstermek</td><td>Yalnızca maç sırasında, geçici bellekte</td></tr>
+  <tr><td>Davet bildirimini açarsan: Firebase kurulum kimliği (bu telefondaki oyuna verilen rastgele numara) ve açtığın tarih</td><td>Oyun kapalıyken sana davet bildirimi göndermek</td><td>Bildirimi kapatana veya hesabını silene kadar</td></tr>
+  <tr><td>Bildirim gönderilen davetlerde: davet edenin ve davet edilenin kullanıcı adı ve saat</td><td>Art arda bildirimle rahatsız edilmeyi önlemek</td><td>Bir saat sonra geçersizdir ve sonraki davet bildiriminde silinir; hesap silinince hemen silinir</td></tr>
   <tr><td>IP adresin</td><td>Bağlantıyı kurmak ve art arda çok sayıda hesap açılmasını önlemek</td><td>Geçici olarak; oyuncu veritabanımıza yazılmaz</td></tr>
 </table>
 <p>Aynı maçın iki kez sayılmaması için rastgele bir maç numarası da yaklaşık 7 gün tutulur. Bu kayıtta kullanıcı adın yer almaz.</p>
@@ -68,6 +71,7 @@
 <h2>5. İşleme amacı, yöntemi ve hukuki sebebi</h2>
 <ul>
   <li><strong>Online hesap ve maçlar:</strong> Senin istediğin online oyun hizmetini sunmak için sözleşmenin kurulması ve ifası (KVKK m. 5/2-c).</li>
+  <li><strong>Davet bildirimi:</strong> Senin açtığın bildirim hizmetini sunmak için sözleşmenin ifası (KVKK m. 5/2-c). Açmadıkça telefonunun kimliği oluşturulmaz.</li>
   <li><strong>Güvenlik ve kötüye kullanımı önleme:</strong> Temel haklarına zarar vermemek kaydıyla meşru menfaat (KVKK m. 5/2-f).</li>
   <li><strong>Bize yazdığın e-postalar:</strong> Talebini yanıtlamak için meşru menfaat ve yasal yükümlülük (KVKK m. 5/2-f ve 5/2-ç).</li>
 </ul>
@@ -76,6 +80,7 @@
 <h2>6. Kimlerle paylaşılır?</h2>
 <ul>
   <li><strong>Cloudflare:</strong> Online maç sunucumuz Cloudflare altyapısında çalışır. Cloudflare, 4. bölümdeki verileri bizim adımıza barındırır ve bağlantını iletirken IP adresini işler. Sunucular yurt dışında, öncelikle Batı Avrupa'dadır; bu aktarım KVKK m. 9 kapsamında yapılır. Ayrıntı: <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare gizlilik politikası</a></li>
+  <li><strong>Google (Firebase Cloud Messaging):</strong> Davet bildirimini açarsan kurulum kimliğini ve bildirimin içeriğini (davet edenin kullanıcı adı) bildirimi telefonuna ulaştırmak için bizim adımıza işler. Google sunucuları yurt dışında olabilir; bu aktarım KVKK m. 9 kapsamında yapılır. Ayrıntı: <a href="https://firebase.google.com/support/privacy">Firebase gizlilik bilgileri</a></li>
   <li><strong>Rakibin:</strong> 4. bölümde belirtilen bilgileri görür.</li>
   <li><strong>Yetkili kurumlar:</strong> Yalnızca yasal olarak zorunlu olduğunda.</li>
 </ul>
@@ -84,6 +89,7 @@
 <ul>
   <li><strong>Oyun kayıtları:</strong> Sen silene kadar telefonunda kalır. Oyunu kaldırarak veya Android'de uygulama verilerini temizleyerek silebilirsin. Android yedeğin varsa onu Google hesabından ayrıca silmelisin.</li>
   <li><strong>Online hesap:</strong> Sen silene kadar saklanır. Oyunu kaldırmak online hesabını silmez; silmek için <a href="#hesap-silme">8. bölümdeki</a> adımları izle.</li>
+  <li><strong>Davet bildirimi:</strong> Online ekranındaki Davet bildirimi bölümünde Kapat'a dokununca kimliği sunucumuzdan sileriz ve Google'dan silmesini isteriz. Google'ın silmesi 180 günü bulabilir.</li>
   <li><strong>E-postalar:</strong> Talebin sonuçlandıktan sonra en fazla 1 yıl saklanır, ardından silinir. Yasal bir zorunluluk varsa bu süre uzayabilir.</li>
 </ul>
 
@@ -91,13 +97,13 @@
 <h2>8. Pixel League online hesabını silme</h2>
 <p><strong>Oyunun içinden:</strong></p>
 <ol>
-  <li>Ana menüden Hızlı maç'ı aç.</li>
-  <li>Online oyna'ya dokun (tarayıcı sürümünde ana ekrandaki Online maç'a dokun).</li>
+  <li>Ana menüden Oyun modları'nı aç.</li>
+  <li>Online maç'a dokun (tarayıcı sürümünde bu düğme ana ekrandadır).</li>
   <li>Adımı ve kayıtlarımı sil'e, ardından Kalıcı olarak sil'e dokun.</li>
 </ol>
 <p>Hesabın hemen silinir.</p>
 <p><strong>Oyun telefonunda yoksa:</strong> <a href="mailto:partindere@gmail.com?subject=Pixel%20League%20hesap%20silme">partindere@gmail.com</a> adresine "Pixel League hesap silme" konusuyla yaz ve kullanıcı adını belirt. Hesabın sana ait olduğunu anlamak için birkaç soru sorabiliriz. Talebini en geç 30 gün içinde sonuçlandırırız.</p>
-<p><strong>Silinenler:</strong> Kullanıcı adın, hesap tarihin, galibiyet, beraberlik ve mağlubiyet sayıların, hesap anahtarının özeti ve engelleme kayıtların.</p>
+<p><strong>Silinenler:</strong> Kullanıcı adın, hesap tarihin, galibiyet, beraberlik ve mağlubiyet sayıların, hesap anahtarının özeti, engelleme kayıtların ve bildirim kaydın.</p>
 <p><strong>Bir süre daha kalabilenler:</strong> Altyapının kurtarma kopyaları silinen veriyi en fazla 30 gün daha içerebilir, sonra bunlar da silinir. Telefonundaki kariyer kayıtların bu işlemden etkilenmez.</p>
 </div>
 
@@ -129,7 +135,7 @@
 
 <section id="en" lang="en">
 <h1>Pixel League Privacy Policy</h1>
-<p class="muted">Effective date: 29.12.2026</p>
+<p class="muted">Effective date: 30.12.2026</p>
 
 <p>This policy explains what data the Pixel League mobile game uses and what choices you have. It also covers the browser test version of the game; there, data described as stored "on your phone" is kept in your browser, and Cloudflare carries your connection when you open the page.</p>
 
@@ -141,6 +147,7 @@
   <li>You do not need an account for career mode or quick matches against the computer. Those saves stay on your phone and are not sent to us.</li>
   <li>Online matches are optional. To play them you choose a username, and we store that name and your match results on our server.</li>
   <li>We do not ask for your real name, email, phone number, contacts, photos or precise location.</li>
+  <li>Invitation notifications are off by default. You can turn them on and off on the online screen.</li>
   <li>You can <a href="#delete-account">delete your online account</a> at any time.</li>
   <li>The game has no ads.</li>
   <li>We do not sell your data.</li>
@@ -151,7 +158,7 @@
 
 
 <h2>4. Data used for online matches</h2>
-<p>This section applies only if you open the online match screen ("Online oyna").</p>
+<p>This section applies only if you open the online match screen ("Online maç").</p>
 <table>
   <tr><th>Data</th><th>Purpose</th><th>Kept for</th></tr>
   <tr><td>The username you choose and the date you created the account</td><td>Matching you with your opponent</td><td>Until you delete your account</td></tr>
@@ -159,6 +166,8 @@
   <tr><td>A one-way hash of your account key</td><td>Making sure only your phone can use your name</td><td>Until you delete your account</td></tr>
   <tr><td>Usernames you have blocked</td><td>Stopping invitations from those players</td><td>Until you or the blocked player deletes their account</td></tr>
   <tr><td>Your in-match actions and connection delay (ping)</td><td>Running the match and showing connection quality</td><td>Only during the match, in temporary memory</td></tr>
+  <tr><td>If you turn on invitation notifications: a Firebase installation ID (a random number given to the game on this phone) and the date you turned them on</td><td>Notifying you of invitations while the game is closed</td><td>Until you turn notifications off or delete your account</td></tr>
+  <tr><td>For invitations sent as a notification: the usernames of both players and the time</td><td>Preventing repeated notifications</td><td>Expires after one hour and is erased when the next invitation notification is sent; erased at once when the account is deleted</td></tr>
   <tr><td>Your IP address</td><td>Making the connection and preventing bulk account creation</td><td>Temporarily; not written to our player database</td></tr>
 </table>
 <p>We also keep a random match number for about 7 days so that a match is not counted twice. That record does not contain your username.</p>
@@ -167,6 +176,7 @@
 <h2>5. Legal bases</h2>
 <ul>
   <li><strong>Online account and matches:</strong> performing our contract with you, that is, providing the online game you asked for.</li>
+  <li><strong>Invitation notifications:</strong> performing our contract with you, that is, providing the notifications you turned on. No ID is created unless you turn them on.</li>
   <li><strong>Security and abuse prevention:</strong> legitimate interests.</li>
   <li><strong>Emails you send us:</strong> legitimate interests in answering you, and legal obligations.</li>
 </ul>
@@ -174,6 +184,7 @@
 <h2>6. Sharing</h2>
 <ul>
   <li><strong>Cloudflare:</strong> our online match server runs on Cloudflare. It hosts the data in section 4 on our behalf and processes your IP address to carry the connection. The servers are primarily in Western Europe, and data may be processed outside your country. More: <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a></li>
+  <li><strong>Google (Firebase Cloud Messaging):</strong> if you turn on invitation notifications, Google processes the installation ID and the notification text (the inviting player's username) on our behalf to deliver it to your phone. Data may be processed outside your country. More: <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></li>
   <li><strong>Your opponent:</strong> sees the information listed in section 4.</li>
   <li><strong>Authorities:</strong> only when the law requires it.</li>
 </ul>
@@ -182,6 +193,7 @@
 <ul>
   <li><strong>Game saves:</strong> kept on your phone until you delete them. Uninstall the game or clear its app data in Android. If you have an Android backup, delete it separately from your Google account.</li>
   <li><strong>Online account:</strong> kept until you delete it. Uninstalling the game does not delete your online account; follow the steps in <a href="#delete-account">section 8</a>.</li>
+  <li><strong>Invitation notifications:</strong> when you tap "Kapat" (Turn off) under "Davet bildirimi" on the online screen, we delete the ID from our server and ask Google to delete it. Google may take up to 180 days.</li>
   <li><strong>Emails:</strong> kept for up to 1 year after your request is closed, then deleted, unless the law requires longer.</li>
 </ul>
 
@@ -189,13 +201,13 @@
 <h2>8. Delete your Pixel League online account</h2>
 <p><strong>In the game</strong> (menus are in Turkish):</p>
 <ol>
-  <li>From the main menu, open "Hızlı maç" (Quick match).</li>
-  <li>Tap "Online oyna" (Play online). In the browser version, tap "Online maç" on the first screen.</li>
+  <li>From the main menu, open "Oyun modları" (Game modes).</li>
+  <li>Tap "Online maç" (Online match). In the browser version, this button is on the first screen.</li>
   <li>Tap "Adımı ve kayıtlarımı sil" (Delete my name and records), then "Kalıcı olarak sil" (Delete permanently).</li>
 </ol>
 <p>Your account is deleted immediately.</p>
 <p><strong>If you no longer have the game:</strong> email <a href="mailto:partindere@gmail.com?subject=Pixel%20League%20account%20deletion">partindere@gmail.com</a> with the subject "Pixel League account deletion" and include your username. We may ask a few questions to confirm that the account is yours. We will complete your request within 30 days.</p>
-<p><strong>What is deleted:</strong> your username, account date, numbers of wins, draws and losses, the hash of your account key and your block records.</p>
+<p><strong>What is deleted:</strong> your username, account date, numbers of wins, draws and losses, the hash of your account key, your block records and your notification record.</p>
 <p><strong>What may remain for a while:</strong> our provider's recovery copies may contain deleted data for up to 30 more days, after which it is removed from them too. Career saves on your phone are not affected.</p>
 </div>
 
